@@ -1,0 +1,6 @@
+interface:
+  display_name: "UI 设计工作流"
+  short_description: "先生成可评审的 UI 效果图，按反馈迭代，用户明确确认后再编写并核验前端代码"
+  default_prompt: "使用 $ui-design-workflow 为我的项目设计 UI，先生成效果图供我确认，确认后再开始编写前端代码。"
+policy:
+  allow_implicit_invocation: true
