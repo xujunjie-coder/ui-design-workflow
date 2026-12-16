@@ -29,13 +29,19 @@
 
 将此仓库克隆到个人技能目录中名为 `ui-design-workflow` 的子目录。若目标已经存在，先检查现有改动，再决定如何合并。
 
+macOS / Linux shell 示例：
+
+```sh
+git clone https://github.com/xujunjie-coder/ui-design-workflow.git ~/.codex/skills/ui-design-workflow
+```
+
 Windows PowerShell 示例：
 
 ```powershell
 git clone https://github.com/xujunjie-coder/ui-design-workflow.git "$env:USERPROFILE\.codex\skills\ui-design-workflow"
 ```
 
-私有仓库需要对应 GitHub 访问权限。仓库仅包含 skill 指令和参考资料，不包含项目实现或示例 UI 图片。
+仓库仅包含 skill 指令和参考资料。
 
 ## 使用
 
